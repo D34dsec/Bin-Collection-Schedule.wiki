@@ -25,7 +25,6 @@ The project contains the following files and folders:
 - `index.html`: The main HTML file that displays the web app content and includes necessary scripts and styles.
 - `index.js`: The JavaScript file containing the logic for fetching and displaying bin collection data.
 - `styles.css`: The CSS file for styling the web app.
-- `proxy-server.js`: A local proxy server for development purposes to bypass CORS restrictions.
 
 ## License
 
